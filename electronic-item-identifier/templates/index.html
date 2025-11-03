@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroBot - AI Electronic Item Identifier</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body id="body-root" class="min-h-screen overflow-hidden">
+    <!-- Background -->
+    <div id="bg-container" class="fixed inset-0 pointer-events-none transition-all duration-500">
+        <div id="light-bg" class="absolute inset-0 bg-gray-100"></div>
+        <div id="dark-bg" class="absolute inset-0 bg-gray-900 opacity-0"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="relative z-10 min-h-screen flex">
+        <!-- Left Sidebar - Settings -->
+        <div id="sidebar" class="w-80 bg-white dark:bg-gray-800 p-6 overflow-y-auto transition-all duration-300">
+            <div class="mb-8">
+                <div class="flex items-center space-x-3 mb-6">
+                    <div class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center">
+                        <i class="fas fa-cog text-white"></i>
+                    </div>
+                    <h2 class="text-xl font-bold text-gray-800 dark:text-white">Customize Bot</h2>
+                </div>
+                
+                <p class="text-gray-600 dark:text-gray-300 text-sm mb-6">Change the colors to customize your bot</p>
+                
+                <!-- Theme Section -->
+                <div class="mb-8">
+                    <h3 class="text-sm font-semibold text-gray-700 dark:text-gray-200 mb-4">Theme</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <!-- Light Theme Button -->
+                        <button id="light-theme-btn" class="theme-btn active p-4 border-2 border-purple-600 rounded-xl hover:shadow-lg transition-all">
+                            <div class="flex flex-col items-center space-y-2">
+                                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-sun text-purple-600 text-xl"></i>
+                                </div>
+                                <span class="text-sm font-medium text-gray-700 dark:text-gray-200">Light</span>
+                            </div>
+                        </button>
+                        
+                        <!-- Dark Theme Button -->
+                        <button id="dark-theme-btn" class="theme-btn p-4 border-2 border-gray-300 dark:border-gray-600 rounded-xl hover:shadow-lg transition-all">
+                            <div class="flex flex-col items-center space-y-2">
+                                <div class="w-12 h-12 bg-gray-200 dark:bg-gray-700 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-moon text-gray-600 dark:text-gray-300 text-xl"></i>
+                                </div>
+                                <span class="text-sm font-medium text-gray-700 dark:text-gray-200">Dark</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Color Section -->
+                <div class="mb-8">
+                    <h3 class="text-sm font-semibold text-gray-700 dark:text-gray-200 mb-3">Color</h3>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Accent color</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <button class="color-btn w-8 h-8 rounded-full bg-purple-600 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="purple"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-pink-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="pink"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-red-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="red"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-orange-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="orange"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-yellow-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="yellow"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-green-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="green"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-blue-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="blue"></button>
+                        <button class="color-btn w-8 h-8 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 border-2 border-white shadow-md hover:scale-110 transition-all" data-color="gradient"></button>
+                    </div>
+                    
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Bot messages</p>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 border-2 border-white shadow-md"></div>
+                        <i class="fas fa-check text-green-500"></i>
+                    </div>
+                </div>
+                
+                <!-- Font Size -->
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-700 dark:text-gray-200 mb-3">Font Size</h3>
+                    <div class="flex items-center space-x-3 bg-gray-100 dark:bg-gray-700 rounded-lg p-2">
+                        <button id="font-decrease" class="p-2 hover:bg-gray-200 dark:hover:bg-gray-600 rounded transition-all">
+                            <i class="fas fa-minus text-gray-600 dark:text-gray-300"></i>
+                        </button>
+                        <span id="font-size-display" class="flex-1 text-center text-sm font-medium text-gray-700 dark:text-gray-200">16px</span>
+                        <button id="font-increase" class="p-2 hover:bg-gray-200 dark:hover:bg-gray-600 rounded transition-all">
+                            <i class="fas fa-plus text-gray-600 dark:text-gray-300"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Chat Area -->
+        <div class="flex-1 flex flex-col">
+            <!-- Card Container -->
+            <div id="chat-card" class="flex-1 flex flex-col m-6 rounded-3xl shadow-2xl overflow-hidden animate-slideIn">
+                <!-- Purple Gradient Header -->
+                <div id="chat-header" class="bg-gradient-to-r from-purple-600 via-purple-500 to-indigo-500 p-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg animate-bounce-slow">
+                            <i class="fas fa-robot text-purple-600 text-lg"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-white text-lg font-bold">ElectroBot</h1>
+                            <p class="text-purple-100 text-xs">AI-Powered Search</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Body -->
+                <div id="chat-body" class="flex-1 p-6 flex flex-col overflow-hidden">
+                    <!-- Chat Messages -->
+                    <div id="chat-container" class="flex-1 overflow-y-scroll mb-4 space-y-4 custom-scrollbar" style="max-height: calc(100vh - 300px);">
+                        <!-- Bot Welcome Message -->
+                        <div class="flex items-start space-x-3 animate-fadeIn">
+                            <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-robot text-gray-600"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div id="welcome-message" class="bg-gray-200 rounded-2xl rounded-tl-none p-4 max-w-md">
+                                    <p class="text-gray-800 text-sm">
+                                        👋 Welcome! I can help you find electronic devices. Describe what you're looking for or upload an image.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Input Section -->
+                    <div id="input-section">
+                        <!-- Text Input -->
+                        <div class="flex items-center space-x-3 mb-4">
+                            <input type="text" id="user-input" 
+                                   class="flex-1 px-4 py-3 rounded-full border-2 focus:outline-none focus:border-purple-500 transition-all" 
+                                   placeholder="Type your message...">
+                            <button id="send-text" 
+                                    class="w-12 h-12 bg-gradient-to-r from-purple-600 to-indigo-500 text-white rounded-full flex items-center justify-center hover:scale-110 transition-all shadow-lg">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Image Upload -->
+                        <input type="file" id="image-upload" accept="image/*" class="hidden">
+                        <label for="image-upload" 
+                               id="upload-area"
+                               class="flex items-center justify-center space-x-2 p-3 border-2 border-dashed rounded-xl cursor-pointer hover:border-purple-500 transition-all">
+                            <i class="fas fa-image text-gray-400"></i>
+                            <span class="text-sm text-gray-500">Upload device image</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

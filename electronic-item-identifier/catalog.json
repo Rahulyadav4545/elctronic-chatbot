@@ -1,0 +1,154 @@
+[
+    {
+        "id": "laptop_1",
+        "name": "Dell XPS 15",
+        "aliases": ["XPS 15", "Dell XPS", "laptop"],
+        "description": "15-inch laptop with 4K OLED display, Intel i9 processor, 32GB RAM, 1TB SSD",
+        "shop": "Tech Haven",
+        "image_path": "static/images/dell_xps_15.jpg"
+    },
+    {
+        "id": "phone_1",
+        "name": "Samsung Galaxy S23",
+        "aliases": ["Galaxy S23", "S23", "Samsung phone"],
+        "description": "6.1-inch AMOLED display, 50MP camera, 8GB RAM, 128GB storage",
+        "shop": "Mobile World",
+        "image_path": "static/images/samsung_s23.jpg"
+    },
+    {
+        "id": "mouse_1",
+        "name": "Logitech MX Master 3",
+        "aliases": ["MX Master 3", "wireless mouse", "ergonomic mouse"],
+        "description": "Wireless ergonomic mouse with thumb rest, 4000 DPI, USB-C charging",
+        "shop": "PC Components",
+        "image_path": "static/images/mx_master_3.jpg"
+    },
+    {
+        "id": "mouse_2",
+        "name": "Logitech G502 HERO",
+        "aliases": ["G502", "wired mouse", "gaming mouse", "black mouse"],
+        "description": "Black wired gaming mouse with RGB lighting, 11 programmable buttons, connected via USB cable",
+        "shop": "PC Components",
+        "image_path": "static/images/logitech_g502.jpg"
+    },
+    {
+        "id": "earbuds_1",
+        "name": "Sony WF-1000XM4",
+        "aliases": ["Sony earbuds", "noise cancelling earbuds", "wireless earbuds"],
+        "description": "True wireless earbuds with industry-leading noise cancellation, 8h battery life",
+        "shop": "Audio Experts",
+        "image_path": "static/images/sony_wf1000xm4.jpg"
+    },
+    {
+        "id": "powerbank_1",
+        "name": "Anker PowerCore 20000mAh",
+        "aliases": ["power bank", "portable charger", "battery pack"],
+        "description": "20000mAh portable charger with 18W USB-C fast charging, 3 ports",
+        "shop": "Gadget World",
+        "image_path": "static/images/anker_powerbank.jpg"
+    },
+    {
+        "id": "keyboard_1",
+        "name": "Keychron K8",
+        "aliases": ["mechanical keyboard", "wireless keyboard", "tenkeyless keyboard"],
+        "description": "Tenkeyless wireless mechanical keyboard with RGB backlight, Gateron switches",
+        "shop": "Keyboard Kingdom",
+        "image_path": "static/images/keychron_k8.jpg"
+    },
+    {
+        "id": "keyboard_2",
+        "name": "Corsair K55 RGB",
+        "aliases": ["K55", "wired keyboard", "gaming keyboard", "black keyboard"],
+        "description": "Black wired gaming keyboard with RGB backlight, quiet membrane keys, connected via USB cable",
+        "shop": "Keyboard Kingdom",
+        "image_path": "static/images/corsair_k55.jpg"
+    },
+    {
+        "id": "phone_2",
+        "name": "iPhone 15 Pro Max",
+        "aliases": ["iPhone 15", "Apple phone", "iOS phone"],
+        "description": "6.7-inch Super Retina XDR display, A17 Pro chip, 48MP camera system, 256GB storage, titanium design",
+        "shop": "Apple Store",
+        "image_path": "static/images/iphone_15_pro.jpg"
+    },
+    {
+        "id": "phone_3",
+        "name": "OnePlus 12",
+        "aliases": ["OnePlus", "Android phone", "flagship phone"],
+        "description": "6.82-inch AMOLED display, Snapdragon 8 Gen 3, 16GB RAM, 512GB storage, 50MP triple camera",
+        "shop": "OnePlus Store",
+        "image_path": "static/images/oneplus_12.jpg"
+    },
+    {
+        "id": "laptop_2",
+        "name": "MacBook Pro M3",
+        "aliases": ["MacBook", "Apple laptop", "M3 chip"],
+        "description": "14-inch Liquid Retina XDR display, M3 Pro chip, 18GB RAM, 512GB SSD, Space Black",
+        "shop": "Apple Store",
+        "image_path": "static/images/macbook_pro_m3.jpg"
+    },
+    {
+        "id": "tablet_1",
+        "name": "iPad Pro 12.9",
+        "aliases": ["iPad", "tablet", "Apple tablet"],
+        "description": "12.9-inch Liquid Retina XDR display, M2 chip, 256GB storage, Apple Pencil support",
+        "shop": "Apple Store",
+        "image_path": "static/images/ipad_pro.jpg"
+    },
+    {
+        "id": "watch_1",
+        "name": "Apple Watch Series 9",
+        "aliases": ["smartwatch", "Apple Watch", "fitness tracker"],
+        "description": "45mm GPS + Cellular, S9 chip, Always-On Retina display, health monitoring",
+        "shop": "Apple Store",
+        "image_path": "static/images/apple_watch_s9.jpg"
+    },
+    {
+        "id": "sensor_1",
+        "name": "DHT22 Temperature Humidity Sensor",
+        "aliases": ["DHT22", "temperature sensor", "humidity sensor"],
+        "description": "Digital temperature and humidity sensor, 3.3V-5V operation, I2C interface, ±0.5°C accuracy",
+        "shop": "Electronics Store",
+        "image_path": "static/images/dht22.jpg"
+    },
+    {
+        "id": "sensor_2",
+        "name": "HC-SR04 Ultrasonic Distance Sensor",
+        "aliases": ["ultrasonic sensor", "distance sensor", "HC-SR04"],
+        "description": "Ultrasonic ranging module, 2cm-400cm range, 5V operation, trigger and echo pins",
+        "shop": "Electronics Store",
+        "image_path": "static/images/hcsr04.jpg"
+    },
+    {
+        "id": "microcontroller_1",
+        "name": "Arduino Uno R3",
+        "aliases": ["Arduino", "Arduino Uno", "microcontroller board"],
+        "description": "ATmega328P microcontroller, 14 digital I/O pins, 6 analog inputs, USB connection, 16MHz",
+        "shop": "Arduino Store",
+        "image_path": "static/images/arduino_uno.jpg"
+    },
+    {
+        "id": "microcontroller_2",
+        "name": "ESP32 DevKit",
+        "aliases": ["ESP32", "WiFi microcontroller", "IoT board"],
+        "description": "Dual-core 240MHz, WiFi + Bluetooth, 30 GPIO pins, 4MB flash, low power consumption",
+        "shop": "IoT Store",
+        "image_path": "static/images/esp32.jpg"
+    },
+    {
+        "id": "microcontroller_3",
+        "name": "Raspberry Pi 4",
+        "aliases": ["Raspberry Pi", "Pi 4", "single board computer"],
+        "description": "Quad-core ARM Cortex-A72, 4GB RAM, dual 4K display support, USB 3.0, Gigabit Ethernet",
+        "shop": "Raspberry Pi Store",
+        "image_path": "static/images/rpi4.jpg"
+    },
+    {
+        "id": "sensor_3",
+        "name": "MPU6050 Gyroscope Accelerometer",
+        "aliases": ["MPU6050", "gyro sensor", "accelerometer", "IMU"],
+        "description": "6-axis motion sensor, 3-axis gyroscope + 3-axis accelerometer, I2C interface, 3.3V-5V",
+        "shop": "Electronics Store",
+        "image_path": "static/images/mpu6050.jpg"
+    }
+]

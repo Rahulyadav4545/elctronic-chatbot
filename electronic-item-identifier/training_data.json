@@ -1,0 +1,27 @@
+[
+  {
+    "query": "sony wh-1000xm5",
+    "result": "Sony WH-1000XM5 Wireless Headphones",
+    "score": 1.0
+  },
+  {
+    "query": "sony headphones",
+    "result": "Sony WH-1000XM5 Wireless Headphones",
+    "score": 1.0
+  },
+  {
+    "query": "wireless headphones",
+    "result": "Sony WH-1000XM5 Wireless Headphones",
+    "score": 1.0
+  },
+  {
+    "query": "redmi note 10 pro phone",
+    "result": "Redmi note 10 lite call recording setting",
+    "score": 0.0
+  },
+  {
+    "query": "fans",
+    "result": "Premium Fans Model",
+    "score": 0.0
+  }
+]

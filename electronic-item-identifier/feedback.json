@@ -1,0 +1,114 @@
+[
+  {
+    "timestamp": "cpu",
+    "query": "a phone having 12 256 ram and 108 camera having 70000 mh battery",
+    "result_id": "keyboard_1",
+    "result_name": "Keychron K8",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "a phone having 12 256 ram and 108 camera having 70000 mh battery",
+    "result_id": "keyboard_1",
+    "result_name": "Keychron K8",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "a phone having 12 256 ram and 108 camera having 70000 mh battery",
+    "result_id": "earbuds_1",
+    "result_name": "Sony WF-1000XM4",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "phone which 7000 mh battery 200 mp camera",
+    "result_id": "earbuds_1",
+    "result_name": "Sony WF-1000XM4",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "phone which 7000 mh battery 200 mp camera",
+    "result_id": "keyboard_1",
+    "result_name": "Keychron K8",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "give me suggestion for a laptop having 16inch havg hdmi",
+    "result_id": "phone_2",
+    "result_name": "iPhone 15 Pro Max",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "give me suggestion for a laptop having 16inch havg hdmi",
+    "result_id": "phone_1",
+    "result_name": "Samsung Galaxy S23",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "give me suggestion for a laptop having 16inch havg hdmi",
+    "result_id": "laptop_2",
+    "result_name": "MacBook Pro M3",
+    "feedback": "positive"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "lights",
+    "result_id": "mock_light_1",
+    "result_name": "Philips LED Bulb 9W",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "lights",
+    "result_id": "mock_light_1",
+    "result_name": "Philips LED Bulb 9W",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "lights",
+    "result_id": "mock_light_1",
+    "result_name": "Philips LED Bulb 9W",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "lights",
+    "result_id": "mock_light_2",
+    "result_name": "Syska LED Downlight 5W",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "a redmi company phone having 108 mp camera and 7000 mh battery",
+    "result_id": "mock_default_2",
+    "result_name": "Premium A Redmi Company Phone Having 108 Mp Camera And 7000 Mh Battery Model",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "cpu",
+    "query": "laptop",
+    "result_id": "mock_default_2",
+    "result_name": "Premium Laptop Model",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "2025-11-03 23:29:20",
+    "query": "redmi note 10 pro phone",
+    "result_id": "google_1",
+    "result_name": "Redmi note 10 lite call recording setting",
+    "feedback": "negative"
+  },
+  {
+    "timestamp": "2025-11-03 23:39:33",
+    "query": "fans",
+    "result_id": "mock_default_1",
+    "result_name": "Premium Fans Model",
+    "feedback": "negative"
+  }
+]
